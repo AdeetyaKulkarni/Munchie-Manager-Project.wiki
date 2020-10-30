@@ -20,6 +20,8 @@ Welcome to the Munchie-Manager-Project wiki!
 
 /getAvail(long restID) - GET - returns all menuItems the restaurant a with restID can make with the items they have in their inventory
 
+/removeMenuItem (long itemID) - removes menu item if it exists. Returns false if item does not exist.
+
 ## POST Calls
 
 /employeeregister(Employee_Bean) - saves employee bean to DB with no modification
